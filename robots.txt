@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lh-vip.netlify.app/sitemap.xml
